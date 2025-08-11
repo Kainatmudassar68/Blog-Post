@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Profile and Recipe Page</title>
+  <link rel="stylesheet" href="blog-styles.css">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f0f0f0;
+      margin: 0;
+      padding: 20px;
+    }
+    /* Recipe Card Styles */
+    .recipe-card {
+      background-color: white;
+      padding: 20px;
+      max-width: 500px;
+      margin: 20px auto;
+    }
+    .recipe-title {
+      color: #5a3d2b;
+      margin-top: 0;
+    }
+    .recipe-description {
+      color: #666;
+    }
+    .recipe-details {
+      margin: 20px 0;
+    }
+    .recipe-info {
+      margin: 5px 0;
+    }
+    .recipe-link {
+      color: #5a3d2b;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .recipe-link:hover {
+      text-decoration: underline;
+      color: #8b5a2b;
+    }
+
+    /* Profile Styles */
+    .profile-container {
+      background-color: white;
+      max-width: 600px;
+      margin: 40px auto;
+    }
+    #profile-header {
+      background-color: #2c3e50;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    .username {
+      margin: 0;
+      font-size: 28px;
+    }
+    .tagline {
+      margin: 5px 0 0;
+      font-style: italic;
+    }
+    #about-me, #contact-info {
+      padding: 20px;
+    }
+    h2 {
+      color: #2c3e50;
+      border-bottom: 1px solid #ddd;
+      padding-bottom: 5px;
+    }
+    .contact-list {
+      list-style-type: none;
+      padding: 0;
+    }
+    .contact-item {
+      margin: 10px 0;
+    }
+    .profile-footer {
+      background-color: #f5f5f5;
+      padding: 15px;
+      text-align: center;
+    }
+    .profile-link {
+      color: #2c3e50;
+      text-decoration: none;
+      margin: 0 10px;
+      font-weight: bold;
+    }
+    .profile-link:hover {
+      color: #3498db;
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="recipe-card">
+    <h1 class="recipe-title">Chocolate Chip Cookies</h1>
+    <p class="recipe-description">Crispy on the edges, chewy in the middle!</p>
+    <div class="recipe-details">
+      <p class="recipe-info">Prep time: 15 mins</p>
+      <p class="recipe-info">Cook time: 10 mins</p>
+    </div>
+    <a class="recipe-link" href="#">View Full Recipe</a>
+  </div>
+
+  <div class="profile-container">
+    <div id="profile-header">
+      <h1 class="username">John Doe</h1>
+      <p class="tagline">Creative Developer & Coffee Enthusiast</p>
+    </div>
+    <div id="about-me">
+      <h2>About Me</h2>
+      <p>Passionate about front-end development and user experience design.</p>
+    </div>
+    <div id="contact-info">
+      <h2>Contact</h2>
+      <ul class="contact-list">
+        <li class="contact-item">Email: john@example.com</li>
+        <li class="contact-item">Phone: +1234567890</li>
+      </ul>
+    </div>
+    <div class="profile-footer">
+      <a class="profile-link" href="#">LinkedIn</a>
+      <a class="profile-link" href="#">GitHub</a>
+    </div>
+  </div>
+
+</body>
+</html>
